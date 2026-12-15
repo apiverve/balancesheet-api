@@ -64,6 +64,7 @@ class BalancesheetData {
   String? filingType;
   String? filingDate;
   String? periodEnd;
+  String? periodType;
   BalancesheetDataBalance? balance;
   BalancesheetDataRatios? ratios;
   BalancesheetDataFormatted? formatted;
@@ -77,6 +78,7 @@ class BalancesheetData {
     this.filingType,
     this.filingDate,
     this.periodEnd,
+    this.periodType,
     this.balance,
     this.ratios,
     this.formatted,
@@ -91,6 +93,7 @@ class BalancesheetData {
       filingType: json['filingType'],
       filingDate: json['filingDate'],
       periodEnd: json['periodEnd'],
+      periodType: json['periodType'],
       balance: json['balance'] != null ? BalancesheetDataBalance.fromJson(json['balance']) : null,
       ratios: json['ratios'] != null ? BalancesheetDataRatios.fromJson(json['ratios']) : null,
       formatted: json['formatted'] != null ? BalancesheetDataFormatted.fromJson(json['formatted']) : null,

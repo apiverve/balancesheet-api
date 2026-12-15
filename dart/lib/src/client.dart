@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/balancesheet?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [ticker] (required) - Stock ticker symbol (e.g. AAPL, MSFT, ADBE) [minLength: 1, maxLength: 6]
+/// * [ticker] (required) - Stock ticker symbol (e.g. AAPL, MSFT, ADBE). A cashtag ($AAPL), exchange prefix (NASDAQ:AAPL) or .US suffix (AAPL.US) is accepted. [minLength: 1, maxLength: 20]
 /// * [year] - Fiscal year to retrieve. Defaults to latest available. History covers only the quarters captured so far; a missing period answers 404 listing the available ones. [min: 2000, max: 2030]
 /// * [quarter] - Fiscal quarter to retrieve. Defaults to latest available. [min: 1, max: 4]
 class BalancesheetClient {
@@ -59,7 +59,7 @@ class BalancesheetClient {
 
   /// Validation rules for parameters.
   static final Map<String, ValidationRule> _validationRules = <String, ValidationRule>{
-    'ticker': ValidationRule(type: 'string', required: true, minLength: 1, maxLength: 6),
+    'ticker': ValidationRule(type: 'string', required: true, minLength: 1, maxLength: 20),
     'year': ValidationRule(type: 'integer', required: false, min: 2000, max: 2030),
     'quarter': ValidationRule(type: 'integer', required: false, min: 1, max: 4),
   };

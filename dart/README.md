@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_balancesheet: ^1.2.7
+  apiverve_balancesheet: ^1.2.8
 ```
 
 Then run:
@@ -62,6 +62,7 @@ void main() async {
     "filingType": "10-K",
     "filingDate": "2025-10-31",
     "periodEnd": "2025-09-27",
+    "periodType": "annual",
     "balance": {
       "totalAssets": 359241000000,
       "currentAssets": 147957000000,
