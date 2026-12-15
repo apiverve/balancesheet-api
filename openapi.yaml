@@ -33,7 +33,9 @@ paths:
           schema:
             type: string
           required: true
-          description: Stock ticker symbol (e.g. AAPL, MSFT, ADBE)
+          description: >-
+            Stock ticker symbol (e.g. AAPL, MSFT, ADBE). A cashtag ($AAPL),
+            exchange prefix (NASDAQ:AAPL) or .US suffix (AAPL.US) is accepted.
           example: AAPL
         - name: year
           in: query
@@ -79,6 +81,7 @@ paths:
                   filingType: 10-K
                   filingDate: '2025-10-31'
                   periodEnd: '2025-09-27'
+                  periodType: annual
                   balance:
                     totalAssets: 359241000000
                     currentAssets: 147957000000
