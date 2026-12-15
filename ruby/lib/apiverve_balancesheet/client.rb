@@ -19,7 +19,7 @@ module APIVerve
       DEFAULT_TIMEOUT = 30
 
       # Validation rules for parameters
-      VALIDATION_RULES = { 'ticker' => { type: 'string', required: true, min_length: 1, max_length: 6 }, 'year' => { type: 'integer', required: false, min: 2000, max: 2030 }, 'quarter' => { type: 'integer', required: false, min: 1, max: 4 } }
+      VALIDATION_RULES = { 'ticker' => { type: 'string', required: true, min_length: 1, max_length: 20 }, 'year' => { type: 'integer', required: false, min: 2000, max: 2030 }, 'quarter' => { type: 'integer', required: false, min: 1, max: 4 } }
 
       # Format validation patterns
       FORMAT_PATTERNS = {
