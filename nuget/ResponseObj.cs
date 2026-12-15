@@ -56,6 +56,9 @@ namespace APIVerve.API.BalanceSheet
         [JsonProperty("periodEnd")]
         public DateTimeOffset? PeriodEnd { get; set; }
 
+        [JsonProperty("periodType")]
+        public string PeriodType { get; set; }
+
         [JsonProperty("balance")]
         public Dictionary<string, long?> Balance { get; set; }
 

@@ -67,7 +67,7 @@ namespace APIVerve.API.BalanceSheet
         /// <summary>Validation rules for parameters</summary>
         private static readonly Dictionary<string, ValidationRule> _validationRules = new Dictionary<string, ValidationRule>
         {
-            { "ticker", new ValidationRule { Type = "string", Required = true, MinLength = 1, MaxLength = 6 } },
+            { "ticker", new ValidationRule { Type = "string", Required = true, MinLength = 1, MaxLength = 20 } },
             { "year", new ValidationRule { Type = "integer", Required = false, Min = 2000, Max = 2030 } },
             { "quarter", new ValidationRule { Type = "integer", Required = false, Min = 1, Max = 4 } }
         };

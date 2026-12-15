@@ -11,7 +11,7 @@ namespace APIVerve.API.BalanceSheet
     public class BalanceSheetQueryOptions
     {
         /// <summary>
-        /// Stock ticker symbol (e.g. AAPL, MSFT, ADBE)
+        /// Stock ticker symbol (e.g. AAPL, MSFT, ADBE). A cashtag ($AAPL), exchange prefix (NASDAQ:AAPL) or .US suffix (AAPL.US) is accepted.
         /// </summary>
         [JsonProperty("ticker")]
         public string Ticker { get; set; }
