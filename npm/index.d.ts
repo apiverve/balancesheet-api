@@ -33,6 +33,7 @@ declare module '@apiverve/balancesheet' {
       filingType:    null | string;
       filingDate:    Date | null;
       periodEnd:     Date | null;
+      periodType:    null | string;
       balance:       { [key: string]: number | null };
       ratios:        Ratios;
       formatted:     Formatted;
