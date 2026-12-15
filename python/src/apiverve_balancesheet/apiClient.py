@@ -24,7 +24,7 @@ class ValidationError(BalancesheetAPIClientError):
 class BalancesheetAPIClient:
     # Validation rules for parameters (generated from schema)
     VALIDATION_RULES = {
-        "ticker": {"type": "string", "required": True, "minLength": 1, "maxLength": 6},
+        "ticker": {"type": "string", "required": True, "minLength": 1, "maxLength": 20},
         "year": {"type": "integer", "required": False, "min": 2000, "max": 2030},
         "quarter": {"type": "integer", "required": False, "min": 1, "max": 4}
     }
